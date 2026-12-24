@@ -1,0 +1,40 @@
+# Python / IDE
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.pytest_cache/
+.mypy_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.log
+
+# Generated reports and screenshots (not uploaded to GitHub)
+reports/
+screenshots/
+public_welfare_images/
+
+# Generated pipeline outputs
+artifacts/
+models/
+logs/
+data/processed/
+data/quant.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Reports and local-only documents
+*.pdf
+*.docx
+交付清单.md
+docs/代码实现详解.md
+docs/代码审核报告.md
+docs/修改说明.md
+docs/PyCharm配置说明.md
+scripts/build_final_report.py

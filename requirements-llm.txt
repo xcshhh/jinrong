@@ -1,0 +1,5 @@
+-r requirements.txt
+transformers>=4.46
+torch>=2.3
+accelerate>=0.30
+modelscope>=1.20

@@ -1,0 +1,21 @@
+{
+  "single_stock_mode": true,
+  "track_symbol": "600519",
+  "track_name": "贵州茅台",
+  "news_pages_requested": 150,
+  "news_rows": 1379,
+  "news_start": "2025-01-03 00:00:00",
+  "news_end": "2026-11-14 09:57:00",
+  "news_sources": {
+    "eastmoney_search_贵州茅台": 646,
+    "eastmoney_search_600519": 437,
+    "cninfo_announcement": 160,
+    "eastmoney_research": 136
+  },
+  "news_days": 236,
+  "max_news_per_day": 53,
+  "max_daily_share": 0.0384,
+  "price_rows": 451,
+  "price_start": "2025-01-02",
+  "price_end": "2026-11-13"
+}
